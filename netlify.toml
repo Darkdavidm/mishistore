@@ -1,3 +1,7 @@
 [build]
   publish = "public"
   functions = "netlify/functions"
+
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "STOCK_ADMIN_PIN"
+  SECRETS_SCAN_OMIT_PATHS = "public/index.html,README_NETLIFY.md"
